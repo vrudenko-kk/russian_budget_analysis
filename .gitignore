@@ -1,0 +1,26 @@
+# Временные файлы Python (кэш компиляции)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Системные файлы операционных систем
+.DS_Store
+Thumbs.db
+
+# Виртуальные окружения (если используешь venv/conda)
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Файлы сред разработки (VS Code, PyCharm)
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
